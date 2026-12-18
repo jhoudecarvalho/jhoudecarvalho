@@ -1,0 +1,12 @@
+PERFIL GITHUB ANIMADO — Jhou de Carvalho (CDW Tech)
+
+COMO PUBLICAR
+1. Logado como jhoudecarvalho, crie o repositório público  jhoudecarvalho/jhoudecarvalho  (mesmo nome do usuário; marque "Add a README").
+2. Suba o README.md e a pasta assets/ inteira (SVGs dark e light) para a raiz do repo, branch main.
+3. Abra https://github.com/jhoudecarvalho — o README aparece no topo do perfil. O tema claro/escuro troca sozinho.
+(gerar_svgs.py regenera os SVGs após editar textos: python3 gerar_svgs.py)
+
+MARCADORES A PREENCHER
+- LinkedIn: "SEU-LINKEDIN" em assets/contato-dark.svg, assets/contato-light.svg, README.md e gerar_svgs.py
+- Instagram: "SEU-INSTAGRAM" nos mesmos arquivos
+(Não há números inventados: nenhum bloco usa contagem de clientes/anos/sites.)
